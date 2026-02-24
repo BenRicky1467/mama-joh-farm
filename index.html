@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Mama Joh Farm — Fresh Vegetables, Eggs, Chicken & Milk</title>
+    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet"> 
+  </head>
+  <body>
+    <header class="bg-green-700 text-white text-center py-8">
+        <h1 class="text-4xl font-bold">Mama Joh Farm</h1>
+        <p class="mt-2 text-lg">Fresh From Our Home To Yours</p>
+    </header>
+    
+
+    
+  <nav class="bg-green-100 py-4 text-center space-x-6">
+    <a href="index.html" class="text-green-800 font-semibold hover:text-green-700">Home</a>
+    <a href="products.html" class="text-green-800 font-semibold hover:text-green-700">Product</a>
+    <a href="about.html" class="text-green-800 font-semibold hover:text-green-700">About</a>
+    <a href="contact.html" class="text-green-800 font-semibold hover:text-green-700">Contact</a>
+  </nav>
+  <main>  
+       <!--heros section-->
+  <section class="relative text-white py-32 px-6">
+  <!-- Background image -->
+  <div class="absolute inset-0">
+    <img src="heros.webp" alt="Fresh Vegetables from Mama Joh Farm" class="w-full h-full object-cover">
+    
+    <!-- Overlay gradient -->
+    <div class="absolute inset-0 bg-gradient-to-b from-green-700/70 to-green-900/70"></div>
+  </div>
+
+  <!-- Content on top -->
+  <div class="relative z-10 text-center max-w-xl mx-auto" data-aos="zoom-in">
+    <h2 class="text-4xl font-bold mb-4">Fresh Vegetables, Eggs & Milk</h2>
+    <p class="text-lg mb-6">
+      We supply fresh farm products directly from our home farm — vegetables, chicken, eggs, and milk.
+    </p>
+    <a href="contact.html"
+       class="inline-block bg-green-600 text-white px-6 py-3 rounded-lg shadow hover:bg-green-700">
+      Order Today
+    </a>
+  </div>
+</section>
+
+
+
+    
+ <section class="bg-gray-50 py-12 px-6" data-aos="fade-up">
+  <h2 class="text-2xl font-bold text-center mb-8">Why Choose Us</h2>
+
+  <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+    <!-- Card 1 -->
+    <div class="p-6 bg-white rounded-xl shadow">
+      <h3 class="font-semibold text-lg mb-2">Fresh Every Day</h3>
+      <p>Daily harvested vegetables and fresh milk straight from our farm.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="p-6 bg-white rounded-xl shadow">
+      <h3 class="font-semibold text-lg mb-2">Home Raised Animals</h3>
+      <p>Healthy chickens and cows raised with care for quality products.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="p-6 bg-white rounded-xl shadow">
+      <h3 class="font-semibold text-lg mb-2">Clean & Natural</h3>
+      <p>No harmful chemicals. 100% natural farm produce.</p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="p-6 bg-white rounded-xl shadow">
+      <h3 class="font-semibold text-lg mb-2">Trusted Local Supply</h3>
+      <p>Serving families in Kilimanjaro and surrounding areas.</p>
+    </div>
+  </div>
+</section>
+
+<div class="mt-10 flex justify-center items-center gap-10">
+
+  <div class="w-20 h-20 animate-bounce">
+    <img src="./icons/carrot.svg" alt="Carrot" class="w-full h-full object-contain">
+  </div>
+
+  <div class="w-20 h-20 animate-bounce delay-150">
+    <img src="./icons/tomato.svg" alt="Tomato" class="w-full h-full object-contain">
+  </div>
+
+  <div class="w-20 h-20 animate-bounce delay-300">
+    <img src="./icons/leafy.svg" alt="Leaf" class="w-full h-full object-contain">
+  </div>
+
+</div>
+
+    
+  </main>
+
+
+ 
+    <footer class="bg-green-700 text-white text-center p-6">
+      <p>📞 +255 652033814 | WhatsApp Available</p>
+      <p>Bomang'ombe, Kilimanjaro, Tanzania</p>  
+    </footer>
+     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+   <script>
+  AOS.init({
+    duration: 1700,      // slower
+    easing: "ease-out-cubic", // smooth natural easing
+    once: true,
+    offset: 120          // starts animation slightly later
+  });
+</script> 
+  </body>
+</html>
